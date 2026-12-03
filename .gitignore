@@ -1,0 +1,14 @@
+# binari e artefatti
+*.o
+*.elf
+*.bin
+*.map
+build/
+
+# soluzioni: di default non tracciare
+soluzioni/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
